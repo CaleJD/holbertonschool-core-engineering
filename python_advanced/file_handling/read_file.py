@@ -2,5 +2,5 @@
 
 
 def read_file(filename=""):
-    with open(UTF8) as file:
-        return file.read
+    with open(filename) as file:
+        print (file.read())
